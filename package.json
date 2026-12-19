@@ -1,0 +1,27 @@
+{
+  "name": "projectflow-ai",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "ProjectFlow AI - 智能项目管理与 AI 协同平台（求职作品集模拟演示项目）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "axios": "^1.22.0",
+    "echarts": "^6.1.0",
+    "element-plus": "^2.14.10",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "unplugin-auto-import": "^21.1.0",
+    "unplugin-vue-components": "^32.1.0",
+    "vite": "^8.4.4"
+  }
+}

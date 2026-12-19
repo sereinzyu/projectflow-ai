@@ -1,0 +1,75 @@
+html:root {
+  /* 品牌与语义色 */
+  --pf-primary: #2f6bff;
+  --pf-primary-600: #2259e6;
+  --pf-primary-700: #1c4bc7;
+  --pf-primary-soft: #eef3ff;
+  --pf-primary-soft-2: #e3ecff;
+  --pf-cyan: #0ea5c6;
+  --pf-cyan-soft: #e8f7fb;
+  --pf-green: #12a56b;
+  --pf-green-soft: #e8f8f1;
+  --pf-amber: #e58a00;
+  --pf-amber-soft: #fff4e3;
+  --pf-red: #e5484d;
+  --pf-red-soft: #fef0ef;
+  --pf-purple: #7a5af8;
+  --pf-purple-soft: #f1eeff;
+
+  /* 中性色 */
+  --pf-bg: #f4f6fb;
+  --pf-surface: #ffffff;
+  --pf-surface-muted: #f8f9fc;
+  --pf-ink: #162033;
+  --pf-ink-2: #475467;
+  --pf-muted: #7b869c;
+  --pf-faint: #98a2b3;
+  --pf-line: #e7ebf3;
+  --pf-line-soft: #f0f2f7;
+
+  /* 侧边栏深色体系 */
+  --pf-sidebar: #0e192d;
+  --pf-sidebar-2: #13223c;
+  --pf-sidebar-text: #9eabc2;
+  --pf-sidebar-text-strong: #f3f6fc;
+
+  /* 圆角与阴影 */
+  --pf-radius-xl: 20px;
+  --pf-radius-lg: 16px;
+  --pf-radius-md: 12px;
+  --pf-radius-sm: 10px;
+  --pf-shadow-card: 0 1px 2px rgba(16, 24, 40, 0.03), 0 8px 24px rgba(16, 24, 40, 0.04);
+  --pf-shadow-hover: 0 2px 4px rgba(16, 24, 40, 0.04), 0 16px 36px rgba(31, 61, 130, 0.09);
+  --pf-shadow-pop: 0 18px 48px rgba(15, 26, 46, 0.16);
+
+  --pf-sidebar-width: 232px;
+  --pf-sidebar-collapsed: 76px;
+  --pf-topbar-height: 64px;
+
+  --pf-font:
+    'Inter', 'HarmonyOS Sans SC', 'MiSans', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC',
+    system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Element Plus 主题变量 */
+  --el-color-primary: #2f6bff;
+  --el-color-primary-light-3: #6b94ff;
+  --el-color-primary-light-5: #97b4ff;
+  --el-color-primary-light-7: #c2d3ff;
+  --el-color-primary-light-8: #d8e3ff;
+  --el-color-primary-light-9: #eef3ff;
+  --el-color-primary-dark-2: #2259e6;
+  --el-color-success: #12a56b;
+  --el-color-warning: #e58a00;
+  --el-color-danger: #e5484d;
+  --el-color-info: #7b869c;
+  --el-text-color-primary: #162033;
+  --el-text-color-regular: #475467;
+  --el-text-color-secondary: #7b869c;
+  --el-border-color: #dfe5ef;
+  --el-border-color-light: #e7ebf3;
+  --el-border-color-lighter: #eef1f6;
+  --el-fill-color-light: #f6f8fc;
+  --el-fill-color-blank: #ffffff;
+  --el-border-radius-base: 10px;
+  --el-font-family: var(--pf-font);
+}

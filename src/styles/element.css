@@ -1,0 +1,257 @@
+/* Element Plus 局部主题微调，保持与 ProjectFlow 设计语言一致 */
+
+.el-button {
+  font-weight: 600;
+  border-radius: 10px;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+
+.el-button:not(.is-link):not(.is-text) {
+  height: 38px;
+  padding: 0 16px;
+}
+
+.el-button--primary {
+  --el-button-bg-color: var(--pf-primary);
+  --el-button-border-color: var(--pf-primary);
+  --el-button-hover-bg-color: var(--pf-primary-600);
+  --el-button-hover-border-color: var(--pf-primary-600);
+  --el-button-active-bg-color: var(--pf-primary-700);
+  --el-button-active-border-color: var(--pf-primary-700);
+  box-shadow: 0 6px 14px rgba(47, 107, 255, 0.22);
+}
+
+.el-button--primary:hover {
+  box-shadow: 0 8px 18px rgba(47, 107, 255, 0.28);
+}
+
+.el-button--default {
+  --el-button-border-color: #dbe2ee;
+  --el-button-hover-text-color: var(--pf-primary);
+  --el-button-hover-border-color: #b9ccff;
+  --el-button-hover-bg-color: #f6f9ff;
+}
+
+.el-button.is-link {
+  font-weight: 600;
+}
+
+.el-input__wrapper,
+.el-textarea__inner,
+.el-select__wrapper {
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px #dfe5ef inset;
+  transition:
+    box-shadow 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.el-input__wrapper:hover,
+.el-select__wrapper:hover {
+  box-shadow: 0 0 0 1px #c6d0e0 inset;
+}
+
+.el-input__wrapper.is-focus,
+.el-select__wrapper.is-focused {
+  box-shadow:
+    0 0 0 1px var(--pf-primary) inset,
+    0 0 0 3px rgba(47, 107, 255, 0.12) !important;
+}
+
+.el-textarea__inner {
+  padding: 10px 12px;
+  line-height: 1.7;
+  color: var(--pf-ink);
+}
+
+.el-textarea__inner:focus {
+  box-shadow:
+    0 0 0 1px var(--pf-primary) inset,
+    0 0 0 3px rgba(47, 107, 255, 0.12);
+}
+
+.el-form-item__label {
+  font-weight: 600;
+  color: var(--pf-ink-2);
+  font-size: 13px;
+}
+
+.el-overlay {
+  background-color: rgba(12, 20, 36, 0.46);
+  backdrop-filter: blur(3px);
+}
+
+.el-dialog {
+  --el-dialog-border-radius: 18px;
+  --el-dialog-padding-primary: 24px;
+  border-radius: 18px;
+  box-shadow: var(--pf-shadow-pop);
+  overflow: hidden;
+}
+
+.el-dialog__header {
+  margin-right: 0;
+  padding-bottom: 12px;
+}
+
+.el-dialog__title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--pf-ink);
+}
+
+.el-dialog__body {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.el-dialog__footer {
+  padding-top: 14px;
+}
+
+.el-drawer {
+  --el-drawer-padding-primary: 24px;
+}
+
+.el-drawer__header {
+  margin-bottom: 0;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--pf-line-soft);
+}
+
+.el-drawer__body {
+  padding-top: 20px;
+}
+
+.el-drawer__footer {
+  padding-top: 16px;
+  border-top: 1px solid var(--pf-line-soft);
+}
+
+.el-message {
+  border-radius: 12px;
+  border: 1px solid var(--pf-line);
+  box-shadow: 0 12px 32px rgba(15, 26, 46, 0.12);
+  padding: 12px 16px;
+}
+
+.el-message .el-message__content {
+  font-weight: 500;
+  color: var(--pf-ink);
+}
+
+.el-popper.is-light {
+  border-radius: 14px;
+  border-color: var(--pf-line);
+  box-shadow: var(--pf-shadow-pop);
+}
+
+.el-popover.el-popper {
+  padding: 0;
+  border-radius: 16px;
+}
+
+.el-date-editor.el-input,
+.el-date-editor.el-input__wrapper {
+  width: 100%;
+}
+
+.el-date-editor .el-input__wrapper {
+  width: 100%;
+}
+
+/* 顶部搜索 autocomplete 弹层 */
+.pf-search-popper.el-popper {
+  border-radius: 14px;
+  border: 1px solid var(--pf-line);
+  box-shadow: var(--pf-shadow-pop);
+  overflow: hidden;
+}
+
+.pf-search-popper .el-autocomplete-suggestion__wrap {
+  max-height: 320px;
+  padding: 8px;
+}
+
+.pf-search-popper .el-autocomplete-suggestion li {
+  border-radius: 10px;
+  padding: 9px 10px;
+  line-height: 1.4;
+}
+
+.pf-search-popper .el-autocomplete-suggestion li:hover,
+.pf-search-popper .el-autocomplete-suggestion li.highlighted {
+  background: var(--pf-primary-soft);
+}
+
+/* 抽屉/弹窗内的滚动条 */
+.el-drawer__body::-webkit-scrollbar {
+  width: 6px;
+}
+
+/* 项目详情抽屉（内容区自行控制滚动） */
+.pf-project-drawer .el-drawer__body {
+  padding: 0;
+  overflow: hidden;
+}
+
+/* 业务抽屉（任务/风险/问题/会议/周报详情，自带头部与滚动区） */
+.pf-task-drawer .el-drawer__body,
+.pf-detail-drawer .el-drawer__body {
+  padding: 0;
+  overflow: hidden;
+}
+
+.notif-popper.el-popover.el-popper {
+  padding: 0;
+  overflow: hidden;
+}
+
+/* 顶部账号菜单 */
+.pf-user-popper.el-popper {
+  padding: 0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.pf-user-popper .el-dropdown-menu {
+  min-width: 212px;
+  padding: 6px;
+}
+
+.pf-user-popper .el-dropdown-menu__item {
+  gap: 7px;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 34px;
+}
+
+.pf-user-menu__head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 4px;
+  padding: 8px 10px 9px;
+  border-bottom: 1px solid var(--pf-line-soft);
+  line-height: 1.4;
+  list-style: none;
+}
+
+.pf-user-menu__head strong {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--pf-ink);
+}
+
+.pf-user-menu__head span {
+  font-size: 11px;
+  color: var(--pf-muted);
+}
